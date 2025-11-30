@@ -1,0 +1,303 @@
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #000;
+}
+
+/* HEADER */
+#main-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 22px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: transparent;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#main-header.scrolled {
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+#main-header .logo img {
+    max-height: 50px;
+}
+
+#main-header .nav-link {
+    color: #fff;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 26px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+#main-header .nav-link:hover{
+    color: #5c5c5c;
+}
+#main-header.scrolled .nav-link {
+    color: #000;
+}
+
+/* HERO VIDEO */
+.hero {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+#myVideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 60px;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.text {
+    font-size: 20px;
+    max-width: 700px;
+    line-height: 1.6;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.card {
+    border: 1px solid #eee;
+    padding: 24px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+/* SECOND SECTION */
+.secondSection h1,
+.secondSection h2,
+.secondSection h3 {
+    margin-bottom: 15px;
+}
+
+/* FOOTER */
+footer {
+    padding: 80px 60px;
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+
+/* RESPONSIVE */
+@media (max-width: 767px) {
+    #main-nav {
+        display: none;
+    }
+
+    #main-header {
+        padding: 15px 30px;
+    }
+
+    .section {
+        padding: 80px 20px;
+    }
+}
+
+.main {
+    background-color: #d9d9d9;
+}
+
+.heading1 {
+    margin-top: 120px;
+    font-weight: bold;
+}
+
+.text1 {
+    margin-top: 80px;
+}
+
+.text2 {
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+.title {
+    margin-top: 30px;
+    font-weight: bold;
+}
+
+
+/* CARDS */
+
+.image-hover-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.5s ease, opacity 0.1s ease;
+}
+
+.image-hover-card img:hover {
+    transform: scale(1.05);
+}
+
+
+/* featured-video */
+
+.featured-video {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    /* or any desired height */
+    margin-bottom: 0;
+    overflow: hidden;
+}
+
+.featured-video-player {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+/* section3 */
+/* GIRL BOY */
+
+.section3-text1 {
+    font-weight: bold;
+}
+
+.section3-text2 {
+    width: 50%;
+}
+
+.section3-images {
+    position: relative;
+    width: 100%;
+    height: auto;
+    margin-bottom: 50%;
+}
+
+.section3-image1 {
+    width: 300px;
+    position: absolute;
+    top: 40px;
+    left: 180px;
+    z-index: 1;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+}
+
+.section3-image2 {
+    width: 250px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    z-index: 2;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+}
+
+
+/* section 4 */
+
+
+
+.section4-text1 {
+    font-weight: bold;
+}
+
+.section4-text2 {
+    width: 50%;
+}
+
+.section4-image {
+    width: 300px;
+    height: 300px;
+
+}
+
+.section4-2 {
+    padding-top: 10%;
+}
+
+
+/* section 6 */
+
+.section6-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.card-left {
+    z-index: 10;
+}
+
+#sixthcard {
+    background-color: #d9d9d9;
+}
+
+/* Reviews Section */
+.reviews-section {
+    background: #f9f9f9;
+}
+
+.reviews-title {
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+.reviews-subtitle {
+    color: #777;
+}
+
+.card .avatar {
+    width: 70px;
+    height: 70px;
+    background: #ddd;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Footer */
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.social-icons a:hover {
+    color: #ccc;
+}
